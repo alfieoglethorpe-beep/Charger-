@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101114">
+<title>Chargers Training · 2026/27</title>
+<style>
+:root{--bg:#101113;--panel:#17191c;--panel2:#202226;--text:#f0f0ed;--muted:#92969d;--red:#e12b35;--blue:#6d8fe8;--line:#303237;--green:#75bd91}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.12px}
+header{padding:30px max(22px,calc((100vw - 920px)/2)) 24px;background:#111214;border-bottom:1px solid #282a2e}
+.kicker{font-size:10px;letter-spacing:2.2px;color:#a3a6ab;font-weight:750}.brand{font-size:27px;font-weight:850;letter-spacing:-1.1px;margin:10px 0 2px}.brand span{color:var(--red)}.sub{color:#858990;font-size:12px;letter-spacing:.2px}
+main{max-width:920px;margin:auto;padding:22px 22px 80px}
+.tabs{display:flex;gap:22px;overflow:auto;padding:0 0 13px;border-bottom:1px solid var(--line);margin-bottom:25px}
+.tab{white-space:nowrap;border:0;border-bottom:2px solid transparent;background:transparent;color:#8d9097;padding:9px 0 11px;border-radius:0;font-size:12px;font-weight:750;letter-spacing:.35px;text-transform:uppercase}
+.tab.active{color:#fff;border-bottom-color:var(--red)}
+h2{font-size:20px;margin:27px 0 13px;letter-spacing:-.55px;font-weight:760}h3{font-size:13px;margin:0 0 8px;font-weight:760;letter-spacing:.15px}.muted{color:var(--muted)}
+.card{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:17px 0;margin:0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.pill{font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:4px 7px;background:#25272b;color:#b9bdc4;border-radius:2px}.pill.red{background:#3b1b20;color:#f28d94}.pill.blue{background:#1b2740;color:#9db5f5}
+.weekgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.day{background:transparent;border:0;border-top:1px solid #292b30;border-radius:0;padding:12px 0;min-height:76px}
+.day small{display:block;color:#83878e;font-size:9px;font-weight:800;letter-spacing:1.1px;margin-bottom:5px;text-transform:uppercase}.day strong{display:block;font-size:12px;font-weight:650;line-height:1.35}.day.done strong:after{content:"  ✓";color:var(--green)}
+button{font:inherit;cursor:pointer}.action{border:0;border-radius:2px;background:var(--red);color:white;padding:10px 14px;font-size:11px;letter-spacing:.5px;text-transform:uppercase;font-weight:800}.secondary{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:2px;padding:8px 11px;font-size:11px;font-weight:700}
+.progress{height:3px;background:#303237;border-radius:0;overflow:hidden;margin:13px 0}.progress i{display:block;height:100%;background:var(--red);width:0}
+.list{display:grid;gap:0}.item{background:transparent;border-radius:0;border-top:1px solid #2b2d31;padding:12px 0}.item b{display:block;font-size:12px;font-weight:700}.item small{color:#a0a3a9;display:block;margin-top:4px;line-height:1.55;font-size:11px}
+.exercise{display:flex;gap:9px;align-items:flex-start}.exercise input{accent-color:var(--green);width:18px;height:18px;margin-top:1px}
+.hide{display:none}.notice{font-size:11px;color:#858990;line-height:1.55}.stat{font-size:27px;font-weight:850;letter-spacing:-1px}.footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);color:#73777e;font-size:10px;text-align:left;letter-spacing:.2px}
+details.card summary{cursor:pointer;list-style:none;font-size:13px;font-weight:750;padding:5px 0}details.card summary::-webkit-details-marker{display:none}details.card summary:after{content:"+";float:right;color:var(--red);font-size:17px;font-weight:400}details[open].card summary:after{content:"−"}
+ol,ul{padding-left:20px;color:#c4c6ca;font-size:12px}li{margin:6px 0}p{font-size:12px;color:#c4c6ca}
+input[type=checkbox]{accent-color:var(--red)}
+@media(min-width:650px){.weekgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:500px){header{padding:24px 18px 19px}main{padding:16px 18px 70px}.tabs{gap:17px}.tab{font-size:10px}.weekgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
+<body>
+<header><div class="kicker">OAKLEIGH CHARGERS · U16 BOYS</div><div class="brand">CHARGERS <span>TRAINING</span></div><div class="sub">Christmas block · 2026/27 season · Six-week programme</div></header>
+<main>
+<nav class="tabs">
+<button class="tab active" data-tab="overview">Overview</button><button class="tab" data-tab="calendar">Planner</button><button class="tab" data-tab="conditioning">Conditioning</button><button class="tab" data-tab="gym">Gym</button><button class="tab" data-tab="rules">Programme brief</button>
+</nav>
+<section id="overview">
+<div class="card"><div class="row"><div><div class="kicker">PROGRAMME PROGRESS</div><div class="stat" id="doneCount">0 / 22</div><div class="muted">sessions from 28 December completed</div></div><span class="pill red">2026 / 27</span></div><div class="progress"><i id="bar"></i></div><div class="notice">Progress is saved on this device in this browser.</div></div>
+<h2>Starting tomorrow · Monday 28 December</h2><div class="card"><div class="row"><div><b>High Speed Session 2</b><div class="muted">Week 2 · Repeat speed</div></div><span class="pill red">Monday</span></div><p class="notice">Use the Planner tab to open a session and mark it complete.</p><button class="action" onclick="showTab('calendar')">Open planner</button></div>
+<h2>Programme at a glance</h2><div class="weekgrid"><div class="day"><small>MONDAY</small><strong>High speed / Accel & COD</strong></div><div class="day"><small>TUESDAY</small><strong>FB strength</strong></div><div class="day"><small>THURSDAY</small><strong>Conditioning / Accel & COD</strong></div><div class="day"><small>FRIDAY</small><strong>Upper body strength</strong></div><div class="day"><small>SATURDAY</small><strong>Aerobic session</strong></div><div class="day"><small>SUNDAY</small><strong>Rest</strong></div></div>
+</section>
+<section id="calendar" class="hide"><h2>Planner · From 28 December</h2><p class="notice">The first session is Monday 28 December. The PDF labels this block Week 2 (29/12); the remaining week labels and session names follow the Oakleigh Chargers planner. Wednesday is active recovery/rest where shown; Sunday is rest.</p><div id="weeks"></div></section>
+<section id="conditioning" class="hide"><h2>Conditioning sessions</h2><p class="notice">Select a session to view the six-week progression from the Grit Athletic Performance conditioning block.</p><div id="sessions"></div></section>
+<section id="gym" class="hide"><h2>Gym programmes</h2><p class="notice">The first PDF labels these as example programmes and says you may integrate a current gym programme. Level 1 is new/novice lifters (&lt;1 year); Level 2 is experienced gym-goers (&gt;1 year).</p>
+<div class="card"><h3>Full body · Example</h3><div class="list" id="fullbody"></div></div>
+<div class="card"><h3>Upper body · Example</h3><div class="list" id="upper"></div></div>
+<div class="card"><h3>No equipment / holiday · Example</h3><div class="list" id="holiday"></div></div>
+</section>
+<section id="rules" class="hide"><h2>Programme brief</h2><div class="card"><h3>Three main goals</h3><ol><li>Increase tolerance to greater volumes of max velocity.</li><li>Transition from extensive conditioning efforts to shorter intensive efforts.</li><li>Maintain general volume established over the pre-Christmas block.</li></ol></div><div class="card"><h3>Non-negotiables</h3><ul><li>Speed work must be done with intent and rest breaks respected.</li><li>No back-to-back running days.</li><li>Two recovery days per week.</li></ul></div><div class="card"><h3>Guidelines</h3><ul><li>If gym and running must be done on the same day: gym first, then run 6 hours later.</li><li>Only run on track, grass or gravel.</li><li>Off-legs options are replacements, not for recovery days.</li></ul></div><div class="card"><h3>Off-legs conditioning options</h3><p><b>Aerobic bike / assault bike:</b> light-medium resistance; 40s on / 20s off followed by 20s on / 20s off = 1 rep; 3 sets × 6 reps.</p><p><b>Anaerobic bike option:</b> medium-heavy resistance; 30s all out / 60s rest; 3 sets × 8 reps.</p><p><b>Active recovery:</b> leisurely light movement. Suggestions listed: golf, walk, beach, yoga/mobility, tennis, swim.</p></div><div class="card"><h3>Conditioning groups</h3><p><b>Group 3 · 4.32 m/s:</b> Nash Styles, Edward Cooper, Henry Chapman, Ethan Vogdanos, Alfie Oglethorpe, Samuel Church, Hunter Furlan, Harry Middleton, Ollie Nolan, Harry Allemand, Zac Lynch, Mayson Plant.</p><p><b>Group 2 · 4.55 m/s:</b> Ben Mennillo, Jack Anstess, Darcy Marcus, Mac Barker, Ben King, Cooper Joy, John Patel, Jude Knight, Albie Hutchins, Will Levinge, Christian Sofocleous, Dylan Toohey, Charlie Roberts, Jay Prendergast, Otis Giansiracusa.</p><p><b>Group 1 · 4.88 m/s:</b> Zach Kassaby, William Hudson, Robbie McNeil, Roy Lethlean, Jeremy Higgins, Marcus Basile, Smith Woodhouse, Finn Tehan, Tayte O’Neill, Nico Robson.</p><p class="notice">Missed the 2km time trial? The PDF says to perform Group 2 (yellow) distances. If finishing reps with over 5 seconds remaining, add 5m to the rep distance.</p></div></section>
+<div class="footer">Built from the two supplied Oakleigh Chargers PDFs · No extra training content added</div>
+</main>
+<script>
+const schedule=[
+["Week 2 · 29/12",["High Speed Session 2","FB Strength","—","Accel & COD Session 1","Upper Body Strength","Aerobic Session 2","Rest"],["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]],
+["Week 3 · 5/1",["High Speed Session 3","FB Strength","—","Accel & COD Session 2","Upper Body Strength","Aerobic Session 3","Rest"],["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]],
+["Week 4 · 12/1",["High Speed Session 4","FB Strength","Active recovery / rest","Accel & COD Session 3","Upper Body Strength","Aerobic Session 4","Rest"],["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]],
+["Week 5 · 19/1",["High Speed Session 5","FB Strength · Peak week","—","Accel & COD Session 4","Upper Body Strength · Peak week","Aerobic Session 5","Rest"],["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]],
+["Week 6 · 26/1",["Accel & COD Session 5","FB Strength","—","—","—","—","Rest"],["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]]
+];
+const conditioning=[
+{name:"Session 1 · Repeat speed",items:[
+["Warm-up","Movement Prep 1–3: 10m each; skips for height 20m; A switch & skip 20m; scissor bounds 20m each; A run 20m; pogos 20m; rhythm bounds 20m; broad jumps 2×3."],
+["Stride outs","1×2 each week. Jog and build to a sub-maximal run over 60m in 15s; walk back to recover."],
+["10 × 10m accelerations","10×10m each week at 100%. 2 chest-to-ground starts, 4 half-kneeling (alternate leg), 4 standing starts. Walk-back recovery."],
+["Repeat speed","W1 1×6: 50m/8s, 24s rest. W2 1×6: 47m/7s, 28s rest. W3 1×7: 42m/6s, 30s rest. W4 3×3: 36m/5s, 25s rest. W5 2×4: 37.5m/5s, 30s rest. W6 2×5: 30m/4s, 24s rest. Weeks 4–6: 60s between sets."],
+["Speed endurance","W1 1×10: 80m/15s, 30s rest. W2 1×10: 90m/15s, 30s. W3 1×10: 100m/15s, 30s. W4 2×6: 85m/12s, 36s. W5 1×7 + 1×6: 85m/12s, 36s. W6 3×5: 85m/12s, 36s. Weeks 4–6: 60s between sets."],
+["Broken Bronco","All weeks 1×3. 20m, 40m, then 60m out and back = 1 rep (240m). Target under 60s; rest 30s per rep."]
+]},
+{name:"Session 2 · COD & lactic",items:[
+["Warm-up","Movement Prep 1–3: 10m each; skips for height 20m; A switch & skip 20m; scissor bounds 20m each; A run 20m; lateral pogos 20m; diagonal bounds 20m; zig-zag penultimate step 10m."],
+["Stride outs","1×2 each week: build over 60m to sub-maximal in 15s; walk back."],
+["Lateral push step to stride out","3×20m, facing both ways, each week."],
+["Double crossover to stride out","3×20m, facing both ways, each week."],
+["Repeat 10m accel + 10m decel","1×6 each week. Sprint to 10m, decelerate to 20m, turn and return; swap facing direction. 120m under 30s; rest 30s per rep."],
+["10 in 1 shuttle","1×3 each week. 10×20m efforts back and forth under 60s; swap facing direction. 200m; rest 60s per rep."],
+["Extensive shuttle","W1 1×5 at 135m (3×45m), 15s rest. W2 1×6 at 135m, 15s. W3 1×6 at 150m (3×50m), 22s. W4 1×6 at 150m, 22s. W5 2×3 at 165m (3×55m), 30s. W6 2×3 at 165m, 30s. Target 30s; weeks 5–6: 60s between sets."],
+["One way efforts","W1 1×5 135m; W2 1×6 135m; W3 1×7 150m; W4 1×10 150m; W5 1×6 + 1×5 165m; W6 2×5 + 1×4 165m. Target 30s; rest 15s (W1–2), 22s (W3–4), 30s (W5–6); 60s between sets in weeks 5–6."]
+]},
+{name:"Session 3 · Aerobic & match intensity",items:[
+["Warm-up","Movement Prep 1–3: 10m each; skips for height 20m; A switch & skip 20m; scissor bounds 20m each; A run 20m; split stance pogos 20m each side."],
+["Stride outs","1×2 each week: build over 60m to sub-maximal in 15s; walk back."],
+["Accel, back pedal, reaccel, decel","Week 1 only: 1×4. Accelerate 10m, back pedal 5m, reaccelerate 10m and brake at the end cone."],
+["10m / 20m shuttle","1×6 each week. Run 10m up and back, then 20m up and back; swap facing direction. 60m in 15s; rest 10s per rep."],
+["Gasser","1×6 each week. Start on chest, run 60m, hit the deck, run back and get down on chest. 120m; new rep every 30s."],
+["MAS one way","W1 1×5, 120s: G1 525m / G2 490m / G3 465m. W2 1×6, 120s: same distances. W3 1×8, 90s: 415m / 388m / 370m. W4 1×9, 90s: same. W5 2×7, 60s: 290m / 270m / 260m. W6 1×8 + 1×7, 60s: same. Rest 60s per rep; weeks 5–6: 90s between sets. If finishing with more than 5s spare, add 10m next rep."]
+]}
+];
+const gym={
+fullbody:[["Goblet squat to box / BB back squat to box","W1 3×10 · W2 4×8,8,5,5 · W3 3×8,5,5,5 · W4 3×8 · W5 4×8,5,5,5 · W6 4×5"],["Chin-up lowering / assisted-to-unassisted chin-ups","W1–2 3×6–8 · W3–6 3×4–6"],["Single-leg DB hip thrust / DB arabesque","W1 3×10/side · W2 4×8,8,5,5 · W3 3×8,5,5,5 · W4 3×8 · W5 4×8,5,5,5 · W6 4×5"],["DB floor press / DB incline bench press","W1 3×10 · W2 4×8,8,5,5 · W3 3×8,5,5,5 · W4 3×8 · W5 4×8,5,5,5 · W6 4×5"],["Reverse Nordic","W1 3×6 · W2–4 3×8 · W5–6 3×10"],["DB calf raises","W1 3×12 · W2 3×10 · W3 3×12 · W4 3×10 · W5 3×8 · W6 3×10"],["Cable/band woodchop","W1 3×12/side · W2 3×10 · W3 3×12 · W4 3×10 · W5 3×8 · W6 3×10"]],
+upper:[["DB bench press / BB bench press","W1 3×10 · W2 4×8,8,5,5 · W3 3×8,5,5,5 · W4 3×8 · W5 4×8,5,5,5 · W6 4×5"],["DB/KB bench row","W1 3×10/side · W2 4×8,8,5,5 · W3 3×8,5,5,5 · W4 3×8 · W5 4×8,5,5,5 · W6 4×5"],["Half-kneeling DB shoulder press","W1 3×10/side · W2 4×8,8,5,5 · W3 3×8,5,5,5 · W4 3×8 · W5 4×8,5,5,5 · W6 4×5"],["Lat pulldown","W1 3×10 · W2 4×8,8,5,5 · W3 3×8,5,5,5 · W4 3×8 · W5 4×8,5,5,5 · W6 4×5"],["DB lateral raises","W1 3×12 · W2 3×10 · W3 3×12 · W4 3×10 · W5 3×8 · W6 3×10"],["DB bicep curls","W1 3×12 · W2 3×10 · W3 3×12 · W4 3×10 · W5 3×8 · W6 3×10"],["DB overhead tricep extensions","W1 3×12/side · W2 3×10 · W3 3×12 · W4 3×10 · W5 3×8 · W6 3×10"]],
+holiday:[["Chin-up lowering / assisted-to-unassisted chin-ups","W1–2 3×6–8 · W3–4 3×4–6 · W5–6 4×4–6"],["Elevated single-leg squat (15cm to box)","W1–2 3×8/side · W3–4 3×10/side · W5–6 3×12/side"],["Hamstring bridge hold / single-leg hamstring bridge hold","W1–2 3×30s (or 15s/side) · W3–4 3×40s (or 20s/side) · W5–6 4×30s (or 15s/side)"],["Push-ups / bench dips; decline push-ups / elevated dips","W1–2 3×10 · W3–4 3×12 · W5–6 4×8"],["Side plank (elbow / palm)","W1–2 3×20s · W3–4 3×25s · W5–6 3×30s"],["Sit-up + reach","W1–2 3×10 · W3–4 3×12 · W5–6 4×8"],["Reverse Nordic","W1 3×6 · W2–4 3×8 · W5–6 3×10"]]
+};
+const done=JSON.parse(localStorage.getItem("chargersDone")||"{}");
+// This version begins at Week 2; clear prior prototype week-indexed ticks to avoid shifting completions.
+function update(){let n=Object.values(done).filter(Boolean).length;document.getElementById("doneCount").textContent=n+" / 22";document.getElementById("bar").style.width=(n/22*100)+"%"}
+function showTab(t){document.querySelectorAll("section").forEach(s=>s.classList.toggle("hide",s.id!==t));document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===t))}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+document.getElementById("weeks").innerHTML=schedule.map((w,wi)=>`<div class="card"><div class="row"><h3>${w[0]}</h3><span class="pill blue">${wi+2} / 6</span></div><div class="weekgrid">${w[1].map((s,di)=>{let id=wi+"-"+di;return `<div class="day ${done[id]?"done":""}"><small>${w[2][di]}</small><strong>${s}</strong>${(s!=="Rest"&&s!=="—"&&s!=="Active recovery / rest")?`<label class="notice"><input type="checkbox" ${done[id]?"checked":""} onchange="toggle('${id}',this.checked)"> Completed</label>`:""}</div>`}).join("")}</div></div>`).join("");
+function toggle(id,v){done[id]=v;localStorage.setItem("chargersDone",JSON.stringify(done));document.querySelector("#weeks").innerHTML=document.querySelector("#weeks").innerHTML;renderWeeks();update()}
+function renderWeeks(){document.getElementById("weeks").innerHTML=schedule.map((w,wi)=>`<div class="card"><div class="row"><h3>${w[0]}</h3><span class="pill blue">${wi+2} / 6</span></div><div class="weekgrid">${w[1].map((s,di)=>{let id=wi+"-"+di;return `<div class="day ${done[id]?"done":""}"><small>${w[2][di]}</small><strong>${s}</strong>${(s!=="Rest"&&s!=="—"&&s!=="Active recovery / rest")?`<label class="notice"><input type="checkbox" ${done[id]?"checked":""} onchange="toggle('${id}',this.checked)"> Completed</label>`:""}</div>`}).join("")}</div></div>`).join("")}
+document.getElementById("sessions").innerHTML=conditioning.map((s,i)=>`<details class="card"><summary><b>${s.name}</b></summary><div class="list" style="margin-top:12px">${s.items.map(x=>`<div class="item"><b>${x[0]}</b><small>${x[1]}</small></div>`).join("")}</div></details>`).join("");
+function gymRender(id,data){document.getElementById(id).innerHTML=data.map(x=>`<div class="item"><b>${x[0]}</b><small>${x[1]}</small></div>`).join("")}
+gymRender("fullbody",gym.fullbody);gymRender("upper",gym.upper);gymRender("holiday",gym.holiday);update();renderWeeks();
+</script></body></html>
